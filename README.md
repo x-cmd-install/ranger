@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,487 · **Forks**: 948 · **Open issues**: 2,252 · **Contributors**: 229
+- **Stars**: 17,485 · **Forks**: 948 · **Open issues**: 2,252 · **Contributors**: 229
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 624 · **Open PRs**: 158 · **Closed issues**: 1506 · **Open issues**: 746 · **Commits**: 5322
+- **Releases**: 0 · **Merged PRs**: 624 · **Open PRs**: 159 · **Closed issues**: 1506 · **Open issues**: 746 · **Commits**: 5322
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 8 | 0 | 1 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 8 | 0 | 1 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 8 | 0 | 4 | 0 |
-| last180d | 2026-06-26 | 0 | 6 | 13 | 5 | 15 | 14 |
-| 360d | 2025-12-28 | 0 | 18 | 21 | 27 | 37 | 31 |
-| last720d | 2025-01-02 | 0 | 41 | 35 | 87 | 67 | 243 |
+| 30d | 2026-11-24 | 0 | 0 | 9 | 0 | 1 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 9 | 0 | 1 | 0 |
+| 90d | 2026-09-25 | 0 | 0 | 9 | 0 | 4 | 0 |
+| last180d | 2026-06-27 | 0 | 6 | 14 | 4 | 15 | 14 |
+| 360d | 2025-12-29 | 0 | 18 | 22 | 27 | 37 | 31 |
+| last720d | 2025-01-03 | 0 | 40 | 36 | 86 | 67 | 239 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for ranger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:16:35Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:55:47Z._
