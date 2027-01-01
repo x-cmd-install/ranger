@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,489 · **Forks**: 947 · **Open issues**: 2,252 · **Contributors**: 229
+- **Stars**: 17,490 · **Forks**: 947 · **Open issues**: 2,252 · **Contributors**: 229
 
 ## Totals (cumulative)
 
@@ -52,12 +52,31 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 10 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 10 | 0 | 1 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 10 | 0 | 4 | 0 |
-| last180d | 2026-07-04 | 0 | 6 | 15 | 4 | 15 | 13 |
-| 360d | 2026-01-05 | 0 | 18 | 23 | 25 | 36 | 31 |
-| last720d | 2025-01-10 | 0 | 38 | 37 | 86 | 67 | 222 |
+| 30d | 2026-12-02 | 0 | 0 | 10 | 0 | 1 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 10 | 0 | 1 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 10 | 0 | 4 | 0 |
+| last180d | 2026-07-05 | 0 | 5 | 15 | 4 | 15 | 13 |
+| 360d | 2026-01-06 | 0 | 18 | 23 | 25 | 36 | 31 |
+| last720d | 2025-01-11 | 0 | 38 | 37 | 86 | 67 | 222 |
+
+## Distribution status
+
+Reported by **124** distros on [repology.org](https://repology.org/project/ranger). **73** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.9.4` | ✅ latest |
+| Debian 14 | `1.9.4` | ✅ latest |
+| Debian 13 | `1.9.4` | ✅ latest |
+| Ubuntu 26.04 LTS | `1.9.4` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.9.3` | ⚠️ outdated |
+| Arch | `1.9.4` | ✅ latest |
+| Homebrew | `1.9.4` | ✅ latest |
+| Fedora rawhide | `1.9.4` | ✅ latest |
+| Nix unstable | `1.9.4-unstable-2026-11-26` | ignored |
+| Void | `1.9.4` | ✅ latest |
+| Alpine edge | `1.9.4` | ✅ latest |
+| openSUSE Tumbleweed | `1.9.4` | ✅ latest |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for ranger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:36:28Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:56:14Z._

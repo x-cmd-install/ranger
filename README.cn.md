@@ -42,7 +42,7 @@ x install ranger
 
 ## 流行度
 
-- **Star**: 17,489 · **Fork**: 947 · **开放 issue**: 2,252 · **贡献者**: 229
+- **Star**: 17,490 · **Fork**: 947 · **开放 issue**: 2,252 · **贡献者**: 229
 
 ## 累计统计
 
@@ -52,12 +52,31 @@ x install ranger
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 10 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 10 | 0 | 1 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 10 | 0 | 4 | 0 |
-| last180d | 2026-07-04 | 0 | 6 | 15 | 4 | 15 | 13 |
-| 360d | 2026-01-05 | 0 | 18 | 23 | 25 | 36 | 31 |
-| last720d | 2025-01-10 | 0 | 38 | 37 | 86 | 67 | 222 |
+| 30d | 2026-12-02 | 0 | 0 | 10 | 0 | 1 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 10 | 0 | 1 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 10 | 0 | 4 | 0 |
+| last180d | 2026-07-05 | 0 | 5 | 15 | 4 | 15 | 13 |
+| 360d | 2026-01-06 | 0 | 18 | 23 | 25 | 36 | 31 |
+| last720d | 2025-01-11 | 0 | 38 | 37 | 86 | 67 | 222 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ranger) 上共有 **124** 个发行版报告此项目。**73** 个 ✅ 已是最新上游版本，**40** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.9.4` | ✅ latest |
+| Debian 14 | `1.9.4` | ✅ latest |
+| Debian 13 | `1.9.4` | ✅ latest |
+| Ubuntu 26.04 LTS | `1.9.4` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.9.3` | ⚠️ outdated |
+| Arch | `1.9.4` | ✅ latest |
+| Homebrew | `1.9.4` | ✅ latest |
+| Fedora rawhide | `1.9.4` | ✅ latest |
+| Nix unstable | `1.9.4-unstable-2026-11-26` | ignored |
+| Void | `1.9.4` | ✅ latest |
+| Alpine edge | `1.9.4` | ✅ latest |
+| openSUSE Tumbleweed | `1.9.4` | ✅ latest |
 
 ## 改进这些数据
 
@@ -68,4 +87,4 @@ ranger 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:36:29Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:56:16Z._
