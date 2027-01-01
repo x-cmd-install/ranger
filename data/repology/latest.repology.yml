@@ -1,3 +1,30 @@
+- repo: epel_10
+  srcname: ranger
+  binnames:
+    - ranger
+  visiblename: ranger
+  version: 1.9.4
+  origversion: 1.9.4-8.el10_3
+  status: newest
+  summary: A vim-like file manager
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - Unspecified
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: ranger
+  binnames:
+    - ranger
+  visiblename: ranger
+  version: 1.9.3
+  origversion: 1.9.3-5
+  status: outdated
+  maintainers:
+    - s5unty@gmail.com
+    - lumin@debian.org
+  categories:
+    - utils
 - repo: raspbian_stable
   subrepo: main
   srcname: ranger
@@ -26,209 +53,275 @@
     - lumin@debian.org
   categories:
     - utils
-- repo: homebrew
+- repo: slitaz_i486
   srcname: ranger
+  binname: ranger
   visiblename: ranger
-  version: HEAD
+  version: 1.9.3
   origversion: null
-  status: rolling
-  summary: File browser
-- repo: kali_rolling
-  subrepo: main
+  status: outdated
+  summary: File manager.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - utilities
+- repo: slitaz_x86_64
+  srcname: ranger
+  binname: ranger
+  visiblename: ranger
+  version: 1.9.4
+  origversion: null
+  status: newest
+  summary: File manager.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - utilities
+- repo: solus
+  srcname: ranger
+  binname: ranger
+  visiblename: ranger
+  version: 1.9.4
+  origversion: null
+  status: newest
+  summary: A simple, vim-like file manager
+  maintainers:
+    - josephriches@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - system.utils
+- repo: rosa_13
+  subrepo: contrib/release
   srcname: ranger
   binnames:
     - ranger
   visiblename: ranger
   version: 1.9.4
-  origversion: 1.9.4-2.1
+  origversion: 1.9.4-2
+  status: newest
+  summary: A flexible console file manager
+  maintainers:
+    - alexander@mezon.ru
+  licenses:
+    - GPLv3+
+  categories:
+    - File tools
+- repo: spack
+  srcname: py-ranger-fm
+  visiblename: py-ranger-fm
+  version: 1.9.3
+  origversion: null
+  status: outdated
+  maintainers:
+    - fallback-mnt-spack@repology
+- repo: starkos
+  subrepo: main
+  srcname: ranger
+  visiblename: ranger
+  version: 1.9.4
+  origversion: 1.9.4-1
+  status: newest
+  summary: A simple, vim-like file manager
+  maintainers:
+    - starkos@disroot.org
+- repo: alpine_3_23
+  subrepo: community
+  srcname: ranger
+  binname: ranger-pyc
+  visiblename: ranger-pyc
+  version: 1.9.4
+  origversion: 1.9.4-r0
+  status: newest
+  summary: Precompiled Python bytecode for ranger
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: slackbuilds
+  srcname: system/ranger
+  visiblename: system/ranger
+  version: 1.9.4
+  origversion: null
+  status: newest
+  maintainers:
+    - dslackw@gmail.com
+  categories:
+    - system
+- repo: alpine_3_18
+  subrepo: community
+  srcname: ranger
+  binname: ranger
+  visiblename: ranger
+  version: 1.9.3
+  origversion: 1.9.3-r6
+  status: outdated
+  summary: VIM-inspired filemanager for the console
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_3_18
+  subrepo: community
+  srcname: ranger
+  binname: ranger-doc
+  visiblename: ranger-doc
+  version: 1.9.3
+  origversion: 1.9.3-r6
+  status: outdated
+  summary: VIM-inspired filemanager for the console (documentation)
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_3_18
+  subrepo: community
+  srcname: ranger
+  binname: ranger-pyc
+  visiblename: ranger-pyc
+  version: 1.9.3
+  origversion: 1.9.3-r6
+  status: outdated
+  summary: Precompiled Python bytecode for ranger
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_3_19
+  subrepo: community
+  srcname: ranger
+  binname: ranger
+  visiblename: ranger
+  version: 1.9.3
+  origversion: 1.9.3-r7
+  status: outdated
+  summary: VIM-inspired filemanager for the console
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_3_19
+  subrepo: community
+  srcname: ranger
+  binname: ranger-doc
+  visiblename: ranger-doc
+  version: 1.9.3
+  origversion: 1.9.3-r7
+  status: outdated
+  summary: VIM-inspired filemanager for the console (documentation)
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_3_19
+  subrepo: community
+  srcname: ranger
+  binname: ranger-pyc
+  visiblename: ranger-pyc
+  version: 1.9.3
+  origversion: 1.9.3-r7
+  status: outdated
+  summary: Precompiled Python bytecode for ranger
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_3_20
+  subrepo: community
+  srcname: ranger
+  binname: ranger
+  visiblename: ranger
+  version: 1.9.3
+  origversion: 1.9.3-r9
+  status: outdated
+  summary: VIM-inspired filemanager for the console
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_3_20
+  subrepo: community
+  srcname: ranger
+  binname: ranger-doc
+  visiblename: ranger-doc
+  version: 1.9.3
+  origversion: 1.9.3-r9
+  status: outdated
+  summary: VIM-inspired filemanager for the console (documentation)
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_3_20
+  subrepo: community
+  srcname: ranger
+  binname: ranger-pyc
+  visiblename: ranger-pyc
+  version: 1.9.3
+  origversion: 1.9.3-r9
+  status: outdated
+  summary: Precompiled Python bytecode for ranger
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_3_21
+  subrepo: community
+  srcname: ranger
+  binname: ranger
+  visiblename: ranger
+  version: 1.9.4
+  origversion: 1.9.4-r0
+  status: newest
+  summary: VIM-inspired filemanager for the console
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_3_21
+  subrepo: community
+  srcname: ranger
+  binname: ranger-doc
+  visiblename: ranger-doc
+  version: 1.9.4
+  origversion: 1.9.4-r0
+  status: newest
+  summary: VIM-inspired filemanager for the console (documentation)
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_3_21
+  subrepo: community
+  srcname: ranger
+  binname: ranger-pyc
+  visiblename: ranger-pyc
+  version: 1.9.4
+  origversion: 1.9.4-r0
+  status: newest
+  summary: Precompiled Python bytecode for ranger
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: ranger
+  binnames:
+    - ranger
+  visiblename: ranger
+  version: 1.9.4
+  origversion: 1.9.4-2
   status: newest
   maintainers:
     - s5unty@gmail.com
     - lumin@debian.org
   categories:
     - utils
-- repo: alpine_3_17
-  subrepo: community
-  srcname: ranger
-  binname: ranger
-  visiblename: ranger
-  version: 1.9.3
-  origversion: 1.9.3-r3
-  status: outdated
-  summary: VIM-inspired filemanager for the console
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_17
-  subrepo: community
-  srcname: ranger
-  binname: ranger-doc
-  visiblename: ranger-doc
-  version: 1.9.3
-  origversion: 1.9.3-r3
-  status: outdated
-  summary: VIM-inspired filemanager for the console (documentation)
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_18
-  subrepo: community
-  srcname: ranger
-  binname: ranger
-  visiblename: ranger
-  version: 1.9.3
-  origversion: 1.9.3-r6
-  status: outdated
-  summary: VIM-inspired filemanager for the console
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_18
-  subrepo: community
-  srcname: ranger
-  binname: ranger-doc
-  visiblename: ranger-doc
-  version: 1.9.3
-  origversion: 1.9.3-r6
-  status: outdated
-  summary: VIM-inspired filemanager for the console (documentation)
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_18
-  subrepo: community
-  srcname: ranger
-  binname: ranger-pyc
-  visiblename: ranger-pyc
-  version: 1.9.3
-  origversion: 1.9.3-r6
-  status: outdated
-  summary: Precompiled Python bytecode for ranger
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_19
-  subrepo: community
-  srcname: ranger
-  binname: ranger
-  visiblename: ranger
-  version: 1.9.3
-  origversion: 1.9.3-r7
-  status: outdated
-  summary: VIM-inspired filemanager for the console
-  maintainers:
-    - john@jo.hnanthony.com
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_19
-  subrepo: community
-  srcname: ranger
-  binname: ranger-doc
-  visiblename: ranger-doc
-  version: 1.9.3
-  origversion: 1.9.3-r7
-  status: outdated
-  summary: VIM-inspired filemanager for the console (documentation)
-  maintainers:
-    - john@jo.hnanthony.com
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_19
-  subrepo: community
-  srcname: ranger
-  binname: ranger-pyc
-  visiblename: ranger-pyc
-  version: 1.9.3
-  origversion: 1.9.3-r7
-  status: outdated
-  summary: Precompiled Python bytecode for ranger
-  maintainers:
-    - john@jo.hnanthony.com
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_20
-  subrepo: community
-  srcname: ranger
-  binname: ranger
-  visiblename: ranger
-  version: 1.9.3
-  origversion: 1.9.3-r9
-  status: outdated
-  summary: VIM-inspired filemanager for the console
-  maintainers:
-    - john@jo.hnanthony.com
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_20
-  subrepo: community
-  srcname: ranger
-  binname: ranger-doc
-  visiblename: ranger-doc
-  version: 1.9.3
-  origversion: 1.9.3-r9
-  status: outdated
-  summary: VIM-inspired filemanager for the console (documentation)
-  maintainers:
-    - john@jo.hnanthony.com
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_20
-  subrepo: community
-  srcname: ranger
-  binname: ranger-pyc
-  visiblename: ranger-pyc
-  version: 1.9.3
-  origversion: 1.9.3-r9
-  status: outdated
-  summary: Precompiled Python bytecode for ranger
-  maintainers:
-    - john@jo.hnanthony.com
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_21
-  subrepo: community
-  srcname: ranger
-  binname: ranger
-  visiblename: ranger
-  version: 1.9.4
-  origversion: 1.9.4-r0
-  status: newest
-  summary: VIM-inspired filemanager for the console
-  maintainers:
-    - john@jo.hnanthony.com
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_21
-  subrepo: community
-  srcname: ranger
-  binname: ranger-doc
-  visiblename: ranger-doc
-  version: 1.9.4
-  origversion: 1.9.4-r0
-  status: newest
-  summary: VIM-inspired filemanager for the console (documentation)
-  maintainers:
-    - john@jo.hnanthony.com
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_21
-  subrepo: community
-  srcname: ranger
-  binname: ranger-pyc
-  visiblename: ranger-pyc
-  version: 1.9.4
-  origversion: 1.9.4-r0
-  status: newest
-  summary: Precompiled Python bytecode for ranger
-  maintainers:
-    - john@jo.hnanthony.com
-  licenses:
-    - GPL-3.0-only
 - repo: alpine_3_22
   subrepo: community
   srcname: ranger
@@ -294,31 +387,19 @@
     - john@jo.hnanthony.com
   licenses:
     - GPL-3.0-only
-- repo: alpine_3_23
-  subrepo: community
+- repo: epel_9
   srcname: ranger
-  binname: ranger-pyc
-  visiblename: ranger-pyc
-  version: 1.9.4
-  origversion: 1.9.4-r0
-  status: newest
-  summary: Precompiled Python bytecode for ranger
-  maintainers:
-    - john@jo.hnanthony.com
-  licenses:
-    - GPL-3.0-only
-- repo: nix_stable_25_11
-  srcname: ranger
+  binnames:
+    - ranger
   visiblename: ranger
-  version: 1.9.3-unstable-2025-11-14
-  origversion: null
+  version: 1.9.3
+  origversion: 1.9.3-6.el9
   status: outdated
-  summary: File manager with minimalistic curses interface
-  maintainers:
-    - nixpkgs@toonn.io
-    - lucas59356@gmail.com
+  summary: A vim-like file manager
   licenses:
-    - GPL-3.0-only
+    - GPLv3+
+  categories:
+    - Unspecified
 - repo: alpine_3_24
   subrepo: community
   srcname: ranger
@@ -358,7 +439,7 @@
     - john@jo.hnanthony.com
   licenses:
     - GPL-3.0-only
-- repo: alpine_edge
+- repo: alpine_3_25
   subrepo: community
   srcname: ranger
   binname: ranger
@@ -371,7 +452,23 @@
     - john@jo.hnanthony.com
   licenses:
     - GPL-3.0-only
-- repo: alpine_edge
+- repo: rosa_2019_1
+  subrepo: contrib/release
+  srcname: ranger
+  binnames:
+    - ranger
+  visiblename: ranger
+  version: 1.9.3
+  origversion: 1.9.3-1
+  status: outdated
+  summary: A flexible console file manager
+  maintainers:
+    - alexander@mezon.ru
+  licenses:
+    - GPLv3+
+  categories:
+    - File tools
+- repo: alpine_3_25
   subrepo: community
   srcname: ranger
   binname: ranger-doc
@@ -384,13 +481,52 @@
     - john@jo.hnanthony.com
   licenses:
     - GPL-3.0-only
-- repo: alpine_edge
+- repo: alpine_3_25
   subrepo: community
   srcname: ranger
   binname: ranger-pyc
   visiblename: ranger-pyc
   version: 1.9.4
   origversion: 1.9.4-r2
+  status: newest
+  summary: Precompiled Python bytecode for ranger
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_edge
+  subrepo: community
+  srcname: ranger
+  binname: ranger
+  visiblename: ranger
+  version: 1.9.4
+  origversion: 1.9.4-r3
+  status: newest
+  summary: VIM-inspired filemanager for the console
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_edge
+  subrepo: community
+  srcname: ranger
+  binname: ranger-doc
+  visiblename: ranger-doc
+  version: 1.9.4
+  origversion: 1.9.4-r3
+  status: newest
+  summary: VIM-inspired filemanager for the console (documentation)
+  maintainers:
+    - john@jo.hnanthony.com
+  licenses:
+    - GPL-3.0-only
+- repo: alpine_edge
+  subrepo: community
+  srcname: ranger
+  binname: ranger-pyc
+  visiblename: ranger-pyc
+  version: 1.9.4
+  origversion: 1.9.4-r3
   status: newest
   summary: Precompiled Python bytecode for ranger
   maintainers:
@@ -456,8 +592,8 @@
   srcname: ranger-git
   binname: ranger-git
   visiblename: ranger-git
-  version: 1.9.3.994.g46e957af
-  origversion: 1.9.3.994.g46e957af-2
+  version: 1.9.3.997.g4bd20bb0
+  origversion: 1.9.3.997.g4bd20bb0-1
   status: rolling
   summary: A simple, vim-like file manager
   maintainers:
@@ -475,16 +611,6 @@
   summary: Simple, vim-like file manager
   licenses:
     - GPL-3.0-only
-- repo: pypi
-  srcname: ranger-fm
-  binname: ranger-fm
-  visiblename: ranger-fm
-  version: 1.9.4
-  origversion: null
-  status: newest
-  summary: Vim-like file manager
-  maintainers:
-    - hut@hut.pm
 - repo: debian_11
   subrepo: bullseye/main
   srcname: ranger
@@ -508,20 +634,6 @@
   version: 1.9.3
   origversion: 1.9.3-5
   status: outdated
-  maintainers:
-    - s5unty@gmail.com
-    - lumin@debian.org
-  categories:
-    - utils
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: ranger
-  binnames:
-    - ranger
-  visiblename: ranger
-  version: 1.9.4
-  origversion: 1.9.4-2
-  status: newest
   maintainers:
     - s5unty@gmail.com
     - lumin@debian.org
@@ -608,32 +720,6 @@
     - GPLv3+
   categories:
     - Unspecified
-- repo: epel_9
-  srcname: ranger
-  binnames:
-    - ranger
-  visiblename: ranger
-  version: 1.9.3
-  origversion: 1.9.3-6.el9
-  status: outdated
-  summary: A vim-like file manager
-  licenses:
-    - GPLv3+
-  categories:
-    - Unspecified
-- repo: epel_10
-  srcname: ranger
-  binnames:
-    - ranger
-  visiblename: ranger
-  version: 1.9.4
-  origversion: 1.9.4-8.el10_3
-  status: newest
-  summary: A vim-like file manager
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Unspecified
 - repo: exherbo
   subrepo: somasis
   srcname: app-misc/ranger
@@ -646,20 +732,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-misc
-- repo: fedora_39
-  subrepo: release
-  srcname: ranger
-  binnames:
-    - ranger
-  visiblename: ranger
-  version: 1.9.3
-  origversion: 1.9.3-12.fc39
-  status: outdated
-  summary: A vim-like file manager
-  licenses:
-    - GPLv3+
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: ranger
@@ -848,15 +920,22 @@
   origversion: null
   status: newest
   summary: File browser
-- repo: raspbian_oldstable
+- repo: homebrew
+  srcname: ranger
+  visiblename: ranger
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: File browser
+- repo: kali_rolling
   subrepo: main
   srcname: ranger
   binnames:
     - ranger
   visiblename: ranger
-  version: 1.9.3
-  origversion: 1.9.3-5
-  status: outdated
+  version: 1.9.4
+  origversion: 1.9.4-2.1
+  status: newest
   maintainers:
     - s5unty@gmail.com
     - lumin@debian.org
@@ -1056,6 +1135,18 @@
     - lucas59356@gmail.com
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_25_11
+  srcname: ranger
+  visiblename: ranger
+  version: 1.9.3-unstable-2025-11-14
+  origversion: null
+  status: outdated
+  summary: File manager with minimalistic curses interface
+  maintainers:
+    - nixpkgs@toonn.io
+    - lucas59356@gmail.com
+  licenses:
+    - GPL-3.0-only
 - repo: nix_stable_26_05
   srcname: ranger
   visiblename: ranger
@@ -1068,10 +1159,21 @@
     - lucas59356@gmail.com
   licenses:
     - GPL-3.0-only
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: ranger
   visiblename: ranger
   version: 1.9.4-unstable-2026-09-09
+  origversion: null
+  status: ignored
+  summary: File manager with minimalistic curses interface
+  maintainers:
+    - nixpkgs@toonn.io
+  licenses:
+    - GPL-3.0-only
+- repo: nix_unstable
+  srcname: ranger
+  visiblename: ranger
+  version: 1.9.4-unstable-2026-11-26
   origversion: null
   status: ignored
   summary: File manager with minimalistic curses interface
@@ -1170,24 +1272,13 @@
     - ranger
   visiblename: ranger
   version: 1.9.4
-  origversion: 1.9.4+git20250910.3f7a3546-1.3
+  origversion: 1.9.4+git20250910.3f7a3546-1.4
   status: newest
   summary: Console File Manager
   licenses:
     - GPL-3.0-or-later
   categories:
     - Productivity/File utilities
-- repo: parabola
-  subrepo: extra
-  srcname: ranger
-  binname: ranger
-  visiblename: ranger
-  version: 1.9.4
-  origversion: 1.9.4-5
-  status: newest
-  summary: Simple, vim-like file manager
-  licenses:
-    - GPL-3.0-only
 - repo: pardus_21
   subrepo: main
   srcname: ranger
@@ -1203,7 +1294,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: ranger
   binnames:
     - ranger
@@ -1217,7 +1308,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: ranger
   binnames:
     - ranger
@@ -1245,20 +1336,6 @@
   version: 1.9.3
   origversion: 1.9.3-6
   status: outdated
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: ranger
-  binnames:
-    - ranger
-  visiblename: ranger
-  version: 1.9.2
-  origversion: 1.9.2-4
-  status: outdated
-  maintainers:
-    - s5unty@gmail.com
-    - cdluminate@gmail.com
-  categories:
-    - utils
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: ranger
@@ -1287,80 +1364,16 @@
     - lumin@debian.org
   categories:
     - utils
-- repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: ranger
-  binnames:
-    - ranger
-  visiblename: ranger
-  version: 1.9.3
-  origversion: 1.9.3-1
-  status: outdated
-  summary: A flexible console file manager
-  maintainers:
-    - alexander@mezon.ru
-  licenses:
-    - GPLv3+
-  categories:
-    - File tools
-- repo: rosa_13
-  subrepo: contrib/release
-  srcname: ranger
-  binnames:
-    - ranger
-  visiblename: ranger
-  version: 1.9.4
-  origversion: 1.9.4-2
-  status: newest
-  summary: A flexible console file manager
-  maintainers:
-    - alexander@mezon.ru
-  licenses:
-    - GPLv3+
-  categories:
-    - File tools
-- repo: slackbuilds
-  srcname: system/ranger
-  visiblename: system/ranger
+- repo: pypi
+  srcname: ranger-fm
+  binname: ranger-fm
+  visiblename: ranger-fm
   version: 1.9.4
   origversion: null
   status: newest
+  summary: Vim-like file manager
   maintainers:
-    - dslackw@gmail.com
-  categories:
-    - system
-- repo: solus
-  srcname: ranger
-  binname: ranger
-  visiblename: ranger
-  version: 1.9.4
-  origversion: null
-  status: newest
-  summary: A simple, vim-like file manager
-  maintainers:
-    - josephriches@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - system.utils
-- repo: spack
-  srcname: py-ranger-fm
-  visiblename: py-ranger-fm
-  version: 1.9.3
-  origversion: null
-  status: outdated
-  maintainers:
-    - fallback-mnt-spack@repology
-- repo: starkos
-  subrepo: main
-  srcname: ranger
-  visiblename: ranger
-  version: 1.9.4
-  origversion: 1.9.4-1
-  status: newest
-  summary: A simple, vim-like file manager
-  maintainers:
-    - starkos@disroot.org
+    - hut@hut.pm
 - repo: t2
   srcname: ranger
   visiblename: ranger
@@ -1549,6 +1562,18 @@
     - lumin@debian.org
   categories:
     - universe/utils
+- repo: vaur
+  srcname: ranger-git
+  binname: ranger-git
+  visiblename: ranger-git
+  version: 1.9.3.997.g4bd20bb0
+  origversion: 1.9.3.997.g4bd20bb0-1
+  status: rolling
+  summary: A simple, vim-like file manager
+  maintainers:
+    - theblazehen@aur
+  licenses:
+    - GPL-3.0-or-later
 - repo: void_x86_64
   subrepo: x86_64
   srcname: ranger
@@ -1569,13 +1594,6 @@
   version: 1.9.4
   origversion: 1.9.4-1
   status: newest
-  summary: A simple, vim-like file manager
+  summary: Simple, vim-like file manager
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q18215973
-  visiblename: ranger
-  version: 1.9.4
-  origversion: null
-  status: newest
-  summary: text-based file manager for Unix-like systems
