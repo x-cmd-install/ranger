@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:56:06Z
+  collectedAt: 2027-01-02T07:23:25Z
 timeline:
   created: 2009-06-04
   lastCommit: 2026-11-26
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 17490
+  star: 17489
   watcher: 146
-  fork: 947
+  fork: 948
   release: 0
   contributor: 229
   pullRequest: 1002
@@ -29,15 +29,15 @@ language:
 totalBytes: 781081
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
-    openPR: 10
+    openPR: 7
     closedIssue: 0
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 10
@@ -45,7 +45,7 @@ recent:
     openIssue: 1
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 10
@@ -53,15 +53,15 @@ recent:
     openIssue: 4
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 5
-    openPR: 15
+    openPR: 14
     closedIssue: 4
     openIssue: 15
     commit: 13
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 18
     openPR: 23
@@ -69,7 +69,7 @@ recent:
     openIssue: 36
     commit: 31
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 38
     openPR: 37
@@ -85,7 +85,7 @@ total:
   commit: 5322
 ---
 path: /home/runner/.x-repo/github.com/ranger/ranger
-collectedAt: 2027-01-01T07:56:08Z
+collectedAt: 2027-01-02T07:23:26Z
 loc:
   Python:
     code: 17817
